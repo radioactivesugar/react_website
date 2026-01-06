@@ -3,150 +3,175 @@
     "company": "OpenAI",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#4FD1C5",
     "funding": [{ "m": 2, "amt": 40.0 }, { "m": 11, "amt": 1.0 }]
   },
   {
     "company": "Scale AI",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#F6AD55",
     "funding": [{ "m": 5, "amt": 14.3 }]
   },
   {
     "company": "Anthropic",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#F687B3",
     "funding": [{ "m": 0, "amt": 1.0 }, { "m": 2, "amt": 3.5 }, { "m": 8, "amt": 12.0 }]
   },
   {
     "company": "Databricks",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#63B3ED",
     "funding": [{ "m": 0, "amt": 10.0 }, { "m": 11, "amt": 4.0 }]
   },
   {
     "company": "Project Prometheus",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#BEE3F8",
     "funding": [{ "m": 10, "amt": 6.2 }]
   },
   {
     "company": "xAI",
     "city": "Palo Alto",
     "coords": [-122.143, 37.4419],
+    "color": "#E9D8FD",
     "funding": [{ "m": 6, "amt": 5.3 }]
   },
   {
     "company": "Anysphere (Cursor)",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#9F7AEA",
     "funding": [{ "m": 10, "amt": 2.3 }]
   },
   {
     "company": "Mistral AI",
     "city": "Paris",
     "coords": [2.3522, 48.8566],
+    "color": "#FC8181",
     "funding": [{ "m": 4, "amt": 0.5 }, { "m": 8, "amt": 2.0 }]
   },
   {
     "company": "Safe Superintelligence",
     "city": "Palo Alto",
     "coords": [-122.143, 37.4419],
+    "color": "#FBB6CE",
     "funding": [{ "m": 3, "amt": 2.0 }]
   },
   {
     "company": "Thinking Machines",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#68D391",
     "funding": [{ "m": 8, "amt": 2.0 }]
   },
   {
     "company": "Reflection AI",
     "city": "New York",
     "coords": [-74.006, 40.7128],
+    "color": "#F6E05E",
     "funding": [{ "m": 9, "amt": 2.0 }]
   },
   {
     "company": "Anduril Industries",
     "city": "Costa Mesa",
     "coords": [-117.919, 33.6411],
+    "color": "#CBD5E0",
     "funding": [{ "m": 5, "amt": 2.5 }]
   },
   {
     "company": "Figure AI",
     "city": "Sunnyvale",
     "coords": [-122.0363, 37.3688],
+    "color": "#76E4F7",
     "funding": [{ "m": 8, "amt": 1.0 }]
   },
   {
     "company": "Groq",
     "city": "Mountain View",
     "coords": [-122.0839, 37.3861],
+    "color": "#ECC94B",
     "funding": [{ "m": 7, "amt": 0.64 }]
   },
   {
     "company": "Hugging Face",
     "city": "New York",
     "coords": [-74.006, 40.7128],
+    "color": "#FFBB00",
     "funding": [{ "m": 2, "amt": 0.395 }]
   },
   {
     "company": "Cerebras Systems",
     "city": "Sunnyvale",
     "coords": [-122.0363, 37.3688],
+    "color": "#A0AEC0",
     "funding": [{ "m": 10, "amt": 1.1 }]
   },
   {
     "company": "Glean",
     "city": "Palo Alto",
     "coords": [-122.143, 37.4419],
+    "color": "#718096",
     "funding": [{ "m": 1, "amt": 0.36 }]
   },
   {
     "company": "Perplexity AI",
     "city": "San Francisco",
     "coords": [-122.4194, 37.7749],
+    "color": "#4299E1",
     "funding": [{ "m": 0, "amt": 0.5 }]
   },
   {
     "company": "Lambda Labs",
     "city": "San Jose",
     "coords": [-121.8863, 37.3382],
+    "color": "#ED64A6",
     "funding": [{ "m": 10, "amt": 1.5 }]
   },
   {
     "company": "Cyera",
     "city": "New York",
     "coords": [-74.006, 40.7128],
+    "color": "#F56565",
     "funding": [{ "m": 11, "amt": 0.4 }]
   },
   {
     "company": "Saviynt",
     "city": "El Segundo",
     "coords": [-118.4165, 33.9192],
+    "color": "#48BB78",
     "funding": [{ "m": 11, "amt": 0.7 }]
   },
   {
     "company": "Lovable",
     "city": "Helsinki",
     "coords": [24.9384, 60.1699],
+    "color": "#805AD5",
     "funding": [{ "m": 11, "amt": 0.33 }]
   },
   {
     "company": "DeepL",
     "city": "Cologne",
     "coords": [6.9583, 50.9375],
+    "color": "#3182CE",
     "funding": [{ "m": 4, "amt": 0.3 }]
   },
   {
     "company": "Wayve",
     "city": "London",
     "coords": [-0.1278, 51.5074],
+    "color": "#38B2AC",
     "funding": [{ "m": 4, "amt": 1.05 }]
   },
   {
     "company": "CoreWeave",
     "city": "Roseland",
     "coords": [-74.3232, 40.8226],
+    "color": "#ED8936",
     "funding": [{ "m": 4, "amt": 1.1 }]
   }
 ]
