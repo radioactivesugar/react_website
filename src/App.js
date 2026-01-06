@@ -9,7 +9,8 @@ function App() {
 
   return (
     <div style={{ padding: '20px', backgroundColor: '#0f172a', color: 'white', minHeight: '100vh', fontFamily: 'sans-serif' }}>
-      <h1 style={{ textAlign: 'center' }}>AI Global Funding 2025</h1>
+      <h1 style={{ textAlign: 'center', margin: '0em 2em' }}>AI Global Funding 2025</h1>
+      <p style = {{textAlign: 'center', fontSize:'0.9em', fontFamily: 'Inter', padding: '0em 2em'}}> This is a <b style={{ fontColor: '#000000'}}>tracker</b> for the funding recieved by major AI companies in the year of 2025 </p>
 
       <div style={{ maxWidth: '800px', margin: '0 auto 20px auto' }}>
         <input

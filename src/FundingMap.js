@@ -5,13 +5,28 @@ const FundingMap = ({ aiData, monthIndex, width, height }) => {
   const [geoData, setGeoData] = useState(null);
   const [nodes, setNodes] = useState([]);
 
-  // D3 Constants
-  const projection = useMemo(() => d3.geoMercator()
-    .scale(250)
-    .translate([width / 1.2, height / 1.3]), [width, height]);
+  // Determine if we are on mobile to shrink circles
+  const isMobile = width < 600;
+
+  const projection = useMemo(() => {
+    // Adjust scale and translate based on width
+    const scaleValue = isMobile ? (width / 600) * 150 : 250;
+    // We center the map differently for mobile
+    const xOffset = isMobile ? width / 2 : width / 1.2;
+    const yOffset = isMobile ? height / 1.8 : height / 1.3;
+
+    return d3.geoMercator()
+      .scale(scaleValue)
+      .translate([xOffset, yOffset]);
+  }, [width, height, isMobile]);
 
   const pathGenerator = d3.geoPath().projection(projection);
-  const radiusScale = d3.scaleSqrt().domain([0, 60]).range([0, 70]);
+
+  // Make the circles smaller on mobile so they don't cover the whole screen
+  const radiusScale = useMemo(() => {
+    const maxRadius = isMobile ? 30 : 70;
+    return d3.scaleSqrt().domain([0, 60]).range([0, maxRadius]);
+  }, [isMobile]);
 
   // Fetch World Map once
   useEffect(() => {
@@ -41,8 +56,15 @@ const FundingMap = ({ aiData, monthIndex, width, height }) => {
     setNodes([...simulationData]);
   }, [monthIndex, projection, aiData]);
 
-  return (
-    <svg width={width} height={height} style={{ background: '#1e293b', borderRadius: '15px', display: 'block', margin: '0 auto' }}>
+
+    return (
+    <svg
+      width={width}
+      height={height}
+      // viewBox helps the SVG maintain its aspect ratio
+      viewBox={`0 0 ${width} ${height}`}
+      style={{ background: '#1e293b', borderRadius: '15px', display: 'block', margin: '0 auto' }}
+    >
       <g className="map-layer">
         {geoData && geoData.features.map((feature, i) => (
           <path key={`path-${i}`} d={pathGenerator(feature)} fill="#334155" stroke="#475569" strokeWidth="0.5" />
